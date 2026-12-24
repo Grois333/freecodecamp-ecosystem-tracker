@@ -1,6 +1,7 @@
 # 🟨 JavaScript Algorithms & Data Structures
 Detailed log of completed JavaScript & Programming challenges.
 
+* [x] JavaScript Algorithms - No Repeats Please
 * [x] JavaScript Algorithms - Inventory Update
 * [x] JavaScript Algorithms - Find the Symmetric Difference
 * [x] Take Home Projects (No test suites yet) - Use the Twitch JSON API (View 

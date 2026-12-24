@@ -1,6 +1,7 @@
 # 📜 All Completed Tasks Log
 Full chronological log of every completed challenge.
 
+* [x] JavaScript Algorithms - No Repeats Please
 * [x] JavaScript Algorithms - Inventory Update
 * [x] JavaScript Algorithms - Find the Symmetric Difference
 * [x] Take Home Projects (No test suites yet) - Use the Twitch JSON API (View 
