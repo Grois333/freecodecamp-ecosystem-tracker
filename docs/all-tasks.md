@@ -1,6 +1,7 @@
 # 📜 All Completed Tasks Log
 Full chronological log of every completed challenge.
 
+* [x] Learn Basic String and Array Methods by Building a Music Player - Step 82
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 81
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 80
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 79
