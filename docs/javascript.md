@@ -1,6 +1,7 @@
 # 🟨 JavaScript Algorithms & Data Structures
 Detailed log of completed JavaScript & Programming challenges.
 
+* [x] JavaScript Algorithms - Inventory Update
 * [x] JavaScript Algorithms - Find the Symmetric Difference
 * [x] Take Home Projects (No test suites yet) - Use the Twitch JSON API (View 
 Solution for Take Home Projects (No test suites yet) - Use the Twitch JSON API (Opens in new window))
