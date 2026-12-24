@@ -1,6 +1,8 @@
 # 📜 All Completed Tasks Log
 Full chronological log of every completed challenge.
 
+* [x] Take Home Projects (No test suites yet) - Show the Local Weather (View 
+Solution for Take Home Projects (No test suites yet) - Show the Local Weather (Opens in new window))
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 77
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 76
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 75
