@@ -1,6 +1,8 @@
 # 📜 All Completed Tasks Log
 Full chronological log of every completed challenge.
 
+* [x] Take Home Projects (No test suites yet) - Build a Memory Light Game (View 
+Solution for Take Home Projects (No test suites yet) - Build a Memory Light Game (Opens in new window))
 * [x] Take Home Projects (No test suites yet) - Build a Tic Tac Toe Game (View 
 Solution for Take Home Projects (No test suites yet) - Build a Tic Tac Toe Game (Opens in new window))
 * [x] JavaScript Algorithms - Pairwise
