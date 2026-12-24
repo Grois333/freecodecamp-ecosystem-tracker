@@ -1,6 +1,7 @@
 # 🟨 JavaScript Algorithms & Data Structures
 Detailed log of completed JavaScript & Programming challenges.
 
+* [x] JavaScript Algorithms - Pairwise
 * [x] JavaScript Algorithms - No Repeats Please
 * [x] JavaScript Algorithms - Inventory Update
 * [x] JavaScript Algorithms - Find the Symmetric Difference
