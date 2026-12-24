@@ -1,6 +1,8 @@
 # 📜 All Completed Tasks Log
 Full chronological log of every completed challenge.
 
+* [x] Take Home Projects (No test suites yet) - Use the Twitch JSON API (View 
+Solution for Take Home Projects (No test suites yet) - Use the Twitch JSON API (Opens in new window))
 * [x] Take Home Projects (No test suites yet) - Build a Wikipedia Viewer (View 
 Solution for Take Home Projects (No test suites yet) - Build a Wikipedia Viewer (Opens in new window))
 * [x] Take Home Projects (No test suites yet) - Show the Local Weather (View 

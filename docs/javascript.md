@@ -1,6 +1,8 @@
 # 🟨 JavaScript Algorithms & Data Structures
 Detailed log of completed JavaScript & Programming challenges.
 
+* [x] Take Home Projects (No test suites yet) - Use the Twitch JSON API (View 
+Solution for Take Home Projects (No test suites yet) - Use the Twitch JSON API (Opens in new window))
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 77
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 76
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 75

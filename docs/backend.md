@@ -1,6 +1,8 @@
 # ⚙️ Back-End Development & APIs
 Detailed log of completed Back-End, Node, and API challenges.
 
+* [x] Take Home Projects (No test suites yet) - Use the Twitch JSON API (View 
+Solution for Take Home Projects (No test suites yet) - Use the Twitch JSON API (Opens in new window))
 * [x] Advanced Node and Express - Send and Display Chat Messages
 * [x] Advanced Node and Express - Announce New Users
 * [x] Advanced Node and Express - Authentication with Socket.IO
