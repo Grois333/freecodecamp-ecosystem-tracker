@@ -1,6 +1,7 @@
 # 🟨 JavaScript Algorithms & Data Structures
 Detailed log of completed JavaScript & Programming challenges.
 
+* [x] Learn Basic String and Array Methods by Building a Music Player - Step 84
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 83
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 82
 * [x] Learn Basic String and Array Methods by Building a Music Player - Step 81
